@@ -1,7 +1,0 @@
-[build]
-  command = "npm run build"
-  publish = "build"
-
-[build.environment]
-  # Vite needs Node 20.19+ or 22.12+
-  NODE_VERSION = "22"

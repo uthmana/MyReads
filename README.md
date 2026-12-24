@@ -1,27 +1,42 @@
-# MyReads project.
+# MyReads
 
-This project is part of the Udacity Nanodegree program and it's the 7th project.
-In this project we were giving a static webpage and our task is to add interactivity to the app by refactoring the static code.
+MyReads is a bookshelf app that lets you select and categorize books you have read, are currently reading, or want to read. It is built with React as the 7th project of a Udacity Nanodegree program.
 
-The project emphasizes using React to build the application and provides an API server and client library that we will use to persist information as user interact with the application.
+**[Live demo](https://my-reads-coral.vercel.app)**
 
-# What the App do;
+[![MyReads home page with books on the Currently Reading, Want to Read and Read shelves](docs/screenshot.jpg)](https://my-reads-coral.vercel.app)
 
- MyReads project is  a bookshelf app that allows you to select and categorize books you have read, are currently reading, or want to read.
+## Features
 
+* See your books on three shelves: Currently Reading, Want to Read and Read.
+* Move a book to another shelf, or take it off your shelves, from the menu on its cover.
+* Search for new books and add them to a shelf.
 
+## About the project
 
+The project started from a static web page, and the task was to make it interactive by refactoring the static code into React components. Udacity provides the API server and client library that store your shelves.
 
-## Dependencies
+## Requirements
 
-* [NodeJs](https://nodejs.org/en/) latest
-* [NPM](https://www.npmjs.com/)
+* [Node.js](https://nodejs.org/en/) 22 (22.22.2 or later) or 24 (24.15 or later)
+* npm, which comes with Node.js
 
 ## Launch the project
 
-* clone the project from ();
-* install all project dependencies with `npm install` (cd myReads directory);
-* start the development server with `npm start`
+```sh
+git clone https://github.com/uthmana/MyReads.git
+cd MyReads
+npm install
+npm start
+```
+
+Then open <http://localhost:5173/MyReads/>.
+
+Other commands:
+
+* `npm test` runs the tests.
+* `npm run build` builds the app into the `build` folder.
+* `npm run preview` serves that build locally.
 
 ## Backend Server
 
@@ -75,5 +90,5 @@ Feel free to clone it and use it as the starter of your own project.
 
 ## Deployment
 
-* **Vercel** builds the app from this repository using the settings in [vercel.json](vercel.json).
+* **Vercel** hosts the [live demo](https://my-reads-coral.vercel.app) and builds the app from this repository using the settings in [vercel.json](vercel.json).
 * **GitHub Pages** is published with `npm run deploy`, which serves the app from `/MyReads/`.

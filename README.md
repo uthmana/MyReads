@@ -72,3 +72,8 @@ The backend API uses a fixed set of cached search results and is limited to a pa
 ## Contributing
 
 Feel free to clone it and use it as the starter of your own project.
+
+## Deployment
+
+* **Vercel** builds the app from this repository using the settings in [vercel.json](vercel.json).
+* **GitHub Pages** is published with `npm run deploy`, which serves the app from `/MyReads/`.
